@@ -4,18 +4,24 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Agency</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+			rel="stylesheet"
+		/>
 		<link rel="shortcut icon" href="images/logo-orange.jpg" type="image/x-icon" />
 		<link rel="stylesheet" href="css/style.css" />
 	</head>
 	<body>
-		<header>
-			<div>
-				<img src="images/logo.jpg" alt="Logo Agency" />
-				<h1>Agency</h1>
+		<header class="flex items-center bg-black justify-between px-6 py-5">
+			<div class="flex items-center gap-2">
+				<img src="images/logo.png" alt="Logo Agency" />
+				<h1 class="text-white font-light text-3xl">Agency</h1>
 			</div>
-			<nav>
+			<nav class="hidden 3xl:flex">
 				<div>
-					<a href="#">Home</a>
+					<a class="text-amber-600" href="#">Home</a>
 					<a href="#">Serviços</a>
 					<a href="#">Registrar</a>
 				</div>
@@ -25,8 +31,8 @@
 				</div>
 			</nav>
 			<div>
-				<img src="images/menu.jpg" alt="Menu" />
-				<nav>
+				<img class="cursor-pointer" src="images/menu.png" alt="Menu" />
+				<nav class="hidden">
 					<a href="#">Entrar</a>
 					<a href="#">Registrar</a>
 					<a href="#">Home</a>
