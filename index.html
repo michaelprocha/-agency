@@ -19,25 +19,25 @@
 				<img src="images/logo.png" alt="Logo Agency" />
 				<h1 class="text-white font-light text-3xl">Agency</h1>
 			</div>
-			<nav class="hidden 3xl:flex">
-				<div>
-					<a class="text-amber-600" href="#">Home</a>
-					<a href="#">Serviços</a>
-					<a href="#">Registrar</a>
+			<nav class="hidden md:flex gap-10">
+				<div class="flex gap-6 items-center">
+					<a class="text-white text-base font-light hover:text-orange-main" href="#">Home</a>
+					<a class="text-white text-base font-light hover:text-orange-main" href="#">Serviços</a>
+					<a class="text-white text-base font-light hover:text-orange-main" href="#">Registrar</a>
 				</div>
-				<div>
-					<a href="#">Entrar</a>
-					<a href="#">Registrar</a>
+				<div class="flex gap-5">
+					<a class="btn" href="#">Entrar</a>
+					<a class="btn border-white bg-transparent hover:text-orange-main hover:border-orange-main" href="#">Registrar</a>
 				</div>
 			</nav>
-			<div>
-				<img class="cursor-pointer" src="images/menu.png" alt="Menu" />
-				<nav class="hidden">
-					<a href="#">Entrar</a>
-					<a href="#">Registrar</a>
-					<a href="#">Home</a>
-					<a href="#">Serviços</a>
-					<a href="#">Registrar</a>
+			<div class="md:hidden">
+				<img id="menu" class="cursor-pointer" src="images/menu.png" alt="Menu" />
+				<nav id="nav" class="hidden">
+					<a href="#" class="uppercase text-white w-full border-solid border-b-2 border-black pb-1 pt-2">Entrar</a>
+					<a href="#" class="uppercase text-white w-full border-solid border-b-2 border-black pb-1">Registrar</a>
+					<a href="#" class="uppercase text-white w-full border-solid border-b-2 border-black pb-1">Home</a>
+					<a href="#" class="uppercase text-white w-full border-solid border-b-2 border-black pb-1">Serviços</a>
+					<a href="#" class="uppercase text-white w-full pb-2">Registrar</a>
 				</nav>
 			</div>
 		</header>
@@ -202,5 +202,6 @@
 			<p>© 2021 Agency</p>
 			<p>A melhor agência web para seus projetos</p>
 		</footer>
+		<script src="/javascript/app.js"></script>
 	</body>
 </html>

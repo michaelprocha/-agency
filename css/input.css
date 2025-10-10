@@ -3,6 +3,7 @@
 @theme {
     --font-lato: "Lato", sans-serif;
     --text-3xl: calc(32 / 16 * 1rem);
+    --color-orange-main: #FF5200;
 }
 
 @layer base{
@@ -32,5 +33,15 @@
 }
 
 @layer components{
+    .btn{
+        @apply py-2 px-4 text-white text-base font-light bg-orange-main uppercase border-solid border border-orange-main rounded-sm;
+    }
 
+    .btn:hover{
+        @apply bg-transparent text-orange-main;
+    }
+
+    .menu{
+        @apply flex flex-col gap-1 items-center absolute bg-orange-main right-6 top-14 w-40 border-solid border border-orange-main rounded-md text-center px-2;
+    }
 }
