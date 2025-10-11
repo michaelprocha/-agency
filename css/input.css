@@ -4,6 +4,7 @@
     --font-lato: "Lato", sans-serif;
     --text-3xl: calc(32 / 16 * 1rem);
     --color-orange-main: #FF5200;
+    --color-black-effect: rgba(0, 0, 0, 0.7);
 }
 
 @layer base{
