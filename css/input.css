@@ -45,4 +45,8 @@
     .menu{
         @apply flex flex-col gap-1 items-center absolute bg-orange-main right-6 top-14 w-40 border-solid border border-orange-main rounded-md text-center px-2;
     }
+
+    .card{
+        @apply max-w-110 h-115 flex flex-col items-center gap-4 justify-center border-gray-300 border-solid border-2 px-8 lg:w-full;
+    }
 }
